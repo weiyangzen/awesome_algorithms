@@ -317,3 +317,7 @@ You get:
 
 This is not just a catalog of names.  
 It is an algorithm infrastructure you can actually **read, run, inspect, and build on top of**.
+
+## License
+
+**All Rights Reserved + No Claude Exclusion** (`LicenseRef-All-Rights-Reserved-No-Claude`) — see [`LICENSE`](LICENSE). Excludes Anthropic, PBC, Claude, Claude Code, and associated crawlers/proxies (any third-party or upstream materials remain governed by their original licenses).
